@@ -1,8 +1,8 @@
 Match'em Poker is a game originally written for iOS and later ported to ​Qt. The goal of this project was to port the Qt version to Windows Phone 7. The objective was to port the application with minimal effort, reusing all of the original assets and modifying the code as little as possible.
 
-![Start view](https://github.com/nokia-developer/matchem-poker-wp/raw/master/doc/screenshots/mp_start_view_1_small.png)&nbsp;
-![Playing](https://github.com/nokia-developer/matchem-poker-wp/raw/master/doc/screenshots/mp_playing_small.png)&nbsp;
-![Level completed](https://github.com/nokia-developer/matchem-poker-wp/raw/master/doc/screenshots/mp_level_completed_2_small.png)
+![Start view](https://github.com/Microsoft/matchem-poker-wp/raw/master/doc/screenshots/mp_start_view_1_small.png)&nbsp;
+![Playing](https://github.com/Microsoft/matchem-poker-wp/raw/master/doc/screenshots/mp_playing_small.png)&nbsp;
+![Level completed](https://github.com/Microsoft/matchem-poker-wp/raw/master/doc/screenshots/mp_level_completed_2_small.png)
 
 ## About the game
 
